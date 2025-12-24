@@ -1,0 +1,20 @@
+server :
+  port : 8080
+  servlet :
+    context-path : /identity
+
+spring :
+  datasource :
+    url : ${DBMS_CONNECTION:jdbc:mysql://localhost:3307/identity_service}
+    driverClassName : "com.mysql.cj.jdbc.Driver"
+    username : ${DBMS_USERNAME:root}
+    password : ${DBMS_PASSWORD:kien1610}
+  jpa :
+    hibernate :
+      ddl-auto : update
+    show-sql : true
+jwt :
+  signerKey : "b92ydSz2HpFX9U9H0+SgvtPRJdLpchTxD7pqwzD4CsPejy3rlSmPFVTeYrQjaZYp"
+  valid-duration : 36000 # in second thời hạn của token
+  refreshable-duration : 360000 # in second thời hạn refreshtoken
+

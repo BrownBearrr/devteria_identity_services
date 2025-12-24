@@ -1,0 +1,5 @@
+jwt :
+  valid-duration : 7200 # in second thời hạn của token
+  refreshable-duration : 72000 # in second thời hạn refreshtoken
+
+
